@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+.venv*/
+venv*/
+
+# Training outputs
+*.zip
+*.pkl
+humanoid_output/
+humanoid_slow/
+humanoid_multispeed/
+humanoid_symphony*/
+out/
+tb_logs/
+
+# Eval outputs
+humanoid_eval/
+eval_slow/
+eval_normal/
+eval_jog/
+*.gif
+
+# Logs
+*.log
+training_progress.log
+
+# W&B
+wandb/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
